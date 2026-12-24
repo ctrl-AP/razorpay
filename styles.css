@@ -132,3 +132,4 @@ main>.card:first-child{margin-top:0}
 .wnh{display:flex;justify-content:space-between;align-items:center;margin:-8px 0 4px}.wnh span{background:#e3edfd;color:#0b4bb5;border-radius:6px;padding:3px 9px;font-size:13px;font-weight:600}.wnh button{width:44px;display:grid;place-items:center;color:var(--mute);margin-inline-end:-10px}
 .art{background:linear-gradient(135deg,#3f4fd0,#2f7bf5);border-radius:14px;height:196px;display:grid;place-items:center;margin-bottom:16px}.mini{background:#fff;border-radius:10px;padding:12px 14px;width:78%;box-shadow:0 8px 22px #0a1c5a44}
 .wn h2{font-size:17px;text-align:center}.wnd{text-align:center;color:var(--mute);min-height:66px;padding:0 6px}.wn .dots{margin:8px 0 4px}.wnb{display:grid;grid-template-columns:1fr 1.6fr;gap:10px}
+main,.sheet{scrollbar-width:none}
