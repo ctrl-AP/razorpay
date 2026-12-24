@@ -43,6 +43,7 @@ The Customers tab shows the same invoices grouped by customer.
 | `styles.css` | Styles |
 | `data.js` | Sample invoices, evidence and documents |
 | `app.js` | Screens, money calculations and actions |
+| `favicon.ico`, `assets/` | Browser tab and home screen icons |
 | `vercel.json` | Response headers |
 
 ## Run or deploy
